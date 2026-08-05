@@ -1,0 +1,25 @@
+.login-section {
+    height: 100vh;
+}
+
+.login-section .login-box {
+    padding: 20px;
+}
+
+.login-box #eye-icon {
+    top: 15px;
+    right: 18px;
+    font-size: 20px;
+}
+
+.login-box #email-icon {
+    top: 15px;
+    right: 18px;
+    font-size: 20px;
+}
+
+.login-box .btn:hover {
+    transform: scale(1.01);
+    background-color: rgba(168, 7, 7, 0.961);
+}
+
